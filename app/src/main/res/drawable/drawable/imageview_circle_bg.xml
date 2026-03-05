@@ -1,0 +1,7 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Fondo circular, por ejemplo gris oscuro -->
+    <solid android:color="@color/yellow" />
+
+</shape>
